@@ -76,8 +76,8 @@ sudo apt update
 
 sudo apt install -y \
     kde-plasma-desktop sddm kde-spectacle kdeconnect kcalc plasma-nm plasma-pa ark \
-    git audacity blender freecad openscad vlc obs-studio qpwgraph qflipper \
-    qbittorrent wireshark remmina openvpn wireguard gwakeonlan gimp kate \
+    git audacity blender freecad openscad vlc obs-studio qpwgraph qflipper fastfetch \
+    qbittorrent wireshark remmina openvpn wireguard gwakeonlan gimp kate sslscan \
     krusader htop btop fish zsh podman chromium adb gdb gcc g++ make cmake python3-pip \
     spotify-client firefox firefox-devedition firefox-nightly code claude-code \
     tor deb.torproject.org-keyring torbrowser-launcher kicad libreoffice golang \
