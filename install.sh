@@ -79,7 +79,7 @@ sudo apt install -y \
     git audacity blender freecad openscad vlc obs-studio qpwgraph qflipper fastfetch \
     qbittorrent wireshark remmina openvpn wireguard gwakeonlan gimp kate sslscan \
     krusader htop btop fish zsh podman chromium adb gdb gcc g++ make cmake python3-pip \
-    spotify-client firefox firefox-devedition firefox-nightly code claude-code \
+    spotify-client firefox firefox-devedition firefox-nightly code claude-code tmux \
     tor deb.torproject.org-keyring torbrowser-launcher kicad libreoffice golang \
     docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
 
